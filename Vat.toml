@@ -1,5 +1,16 @@
 [package]
 name = "VatTestPackage"
-version = "0.1.0"
+version = "0.1.1"
+authors = ["birdpersonxo"]
+description = "Test publish with user name check"
+license = "MIT"
+tags = ["nuke", "houdini", "maya"]
 
 [dependencies]
+
+[env.PYTHONPATH]
+values = "{root}"
+
+[cmd.python]
+values = ["python", "test.py"]
+allow_untagged = true
